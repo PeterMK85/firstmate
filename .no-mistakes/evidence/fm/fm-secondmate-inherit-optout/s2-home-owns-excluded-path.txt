@@ -1,0 +1,18 @@
+### S2: alpha home writes its own crew-dispatch.json; primary changes its rules; push again
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+  crew-dispatch.json: excluded - excluded for this secondmate
+  crew-harness: unchanged
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+  crew-dispatch.json: pushed
+  crew-harness: unchanged
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+exit=
+--- alpha crew-dispatch.json (must be its own):
+{"rules":[{"match":"context-B own rules"}]}
+--- beta crew-dispatch.json (must be primary v2):
+{"rules":[{"match":"context-A projects v2"}]}
+--- alpha aside copies:
+.crew-dispatch.json.excluded.20261209T023403Z
+.fm-inherit-crew-dispatch.json.excluded

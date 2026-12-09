@@ -1,0 +1,35 @@
+### S5: remote receiver - put, then exclude, then home replaces with symlink, then exclude again, then re-include via put
+> put config/crew-dispatch.json gen 1
+pushed: config/crew-dispatch.json
+exit=0
+.fm-inherit-crew-dispatch.json.generation
+crew-dispatch.json
+> exclude config/crew-dispatch.json gen 2
+quarantined: config/.crew-dispatch.json.excluded.20261209T023448Z (excluded)
+excluded: config/crew-dispatch.json
+exit=0
+.crew-dispatch.json.excluded.20261209T023448Z
+.fm-inherit-crew-dispatch.json.excluded
+.fm-inherit-crew-dispatch.json.generation
+> home places its own dotfiles symlink at the excluded path
+> exclude again gen 3 (must leave the symlink untouched)
+excluded: config/crew-dispatch.json
+exit=0
+-rw-------@ 1 petermarosi  staff  38 Dec  9 03:34 .crew-dispatch.json.excluded.20261209T023448Z
+-rw-------@ 1 petermarosi  staff   9 Dec  9 03:34 .fm-inherit-crew-dispatch.json.excluded
+-rw-------@ 1 petermarosi  staff  76 Dec  9 03:34 .fm-inherit-crew-dispatch.json.generation
+lrwxr-xr-x@ 1 petermarosi  staff  76 Dec  9 03:34 crew-dispatch.json -> /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/dotfiles.json
+> generation query
+3
+exit=0
+> re-include: put gen 4
+pushed: config/crew-dispatch.json
+exit=0
+-rw-------@ 1 petermarosi  staff  38 Dec  9 03:34 .crew-dispatch.json.excluded.20261209T023448Z
+-rw-------@ 1 petermarosi  staff  74 Dec  9 03:34 .fm-inherit-crew-dispatch.json.generation
+-rw-------@ 1 petermarosi  staff  38 Dec  9 03:34 crew-dispatch.json
+content: {"rules":[{"match":"primary rules"}]}
+dotfiles target intact: {"rules":"own"}
+> adversarial: exclude a non-allowlisted path
+error: path is not inherited material: config/secondmate-harness
+exit=1

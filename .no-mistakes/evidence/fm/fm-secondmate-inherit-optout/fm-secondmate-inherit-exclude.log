@@ -1,0 +1,14 @@
+ok - absent exclusion file keeps today's inheritance
+ok - local exclusion is honored, kept out of rereads, and an existing copy is moved aside
+ok - after the first convergence the secondmate home owns an excluded path
+ok - removing the exclusion resumes inheritance and keeps the secondmate's own copy
+ok - unknown, malformed, and unreadable exclusion files refuse without changing the home
+ok - fm-config-push honors the exclusion and sends no reread for it
+ok - fm-config-push refuses a malformed exclusion file
+ok - remote route without an exclusion file is unchanged
+ok - remote exclusion is honored and an existing copy is moved aside
+ok - remote home owns an excluded path after the first convergence
+ok - remote home may replace an excluded path with a symlink
+ok - remote re-inclusion resumes inheritance and keeps the home's own copy
+ok - remote route refuses a malformed exclusion file before sending anything
+ok - a receiver too old to apply an exclusion refuses rather than keeping the copy silently

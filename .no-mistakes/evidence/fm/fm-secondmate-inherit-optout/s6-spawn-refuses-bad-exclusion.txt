@@ -1,0 +1,11 @@
+### S6: launching secondmate gamma whose inherit-exclude names a non-inherited item
+inherit-exclude: config/not-a-real-item
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/gamma/inherit-exclude: line 1 names config/not-a-real-item, which is not an inherited item
+exit=1
+--- gamma home created?
+ls: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/gamma: No such file or directory
+--- primary state:
+alpha.meta
+beta.meta

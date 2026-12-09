@@ -1,0 +1,49 @@
+### S4: adversarial exclusion files for alpha; primary changes crew-harness to claude
+
+>>> inherit-exclude contains: [config/secondmate-harness]
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+error: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 names config/secondmate-harness, which is not an inherited item
+  secondmate-accounts/alpha/inherit-exclude: error - /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 names config/secondmate-harness, which is not an inherited item
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+  crew-harness: pushed
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+exit=
+alpha home UNCHANGED (crew-harness still: codex)
+
+>>> inherit-exclude contains: [config/../config/crew-dispatch.json]
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+error: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 names config/../config/crew-dispatch.json, which is not an inherited item
+  secondmate-accounts/alpha/inherit-exclude: error - /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 names config/../config/crew-dispatch.json, which is not an inherited item
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+exit=
+alpha home UNCHANGED (crew-harness still: codex)
+
+>>> inherit-exclude contains: [  config/crew-dispatch.json trailing]
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+error: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 is malformed: an item is one path with no spaces or control characters
+  secondmate-accounts/alpha/inherit-exclude: error - /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: line 1 is malformed: an item is one path with no spaces or control characters
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+exit=
+alpha home UNCHANGED (crew-harness still: codex)
+
+>>> inherit-exclude is a directory
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+error: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: must be a readable regular file
+  secondmate-accounts/alpha/inherit-exclude: error - /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary/config/secondmate-accounts/alpha/inherit-exclude: must be a readable regular file
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+exit=

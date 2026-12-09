@@ -1,0 +1,20 @@
+### S3: remove the exclusion line (file now only a comment) and push again
+config-push: /var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/primary -> live secondmate homes
+secondmate alpha (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha):
+  crew-dispatch.json: pushed - moved the secondmate's own copy aside to /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/alpha/config/.crew-dispatch.json.excluded.20261209T023434Z
+  crew-harness: pushed
+CONFIG_REREAD: secondmate alpha: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+secondmate beta (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.0X4RbM/beta):
+CONFIG_REREAD: secondmate beta: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+--- alpha/config:
+.crew-dispatch.json.excluded.20261209T023403Z
+.crew-dispatch.json.excluded.20261209T023434Z
+crew-dispatch.json
+crew-harness
+--- alpha crew-dispatch.json (must be primary v2):
+{"rules":[{"match":"context-A projects v2"}]}
+--- alpha crew-harness (must be claude):
+claude
+--- alpha own copies moved aside:
+.crew-dispatch.json.excluded.20261209T023403Z: {"rules":[{"match":"context-A projects only"}]}
+.crew-dispatch.json.excluded.20261209T023434Z: {"rules":[{"match":"context-B own rules"}]}
