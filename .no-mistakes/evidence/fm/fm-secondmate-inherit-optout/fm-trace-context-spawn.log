@@ -12,3 +12,4 @@ ok - two unrelated routed tasks through one persistent Secondmate root distinct 
 ok - secondmate carrier and FM_TRACE_CONTEXT snapshot always agree, both derived from one frozen decision (file-decided path)
 ok - excluded trace-context: the secondmate home's own flag, or its absence, decides instead of the primary's frozen decision
 # all fm-trace-context-spawn tests passed
+exit=0

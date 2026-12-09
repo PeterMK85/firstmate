@@ -5,6 +5,12 @@ ok - removing the exclusion resumes inheritance and keeps the secondmate's own c
 ok - unknown, malformed, and unreadable exclusion files refuse without changing the home
 ok - fm-config-push honors the exclusion and sends no reread for it
 ok - fm-config-push refuses a malformed exclusion file
+ok - a local secondmate launch refuses when an exclusion cannot be applied
+ok - a local secondmate launch refuses when a destination guard keeps an excluded copy in place
+ok - a local secondmate launch refuses when a destination guard refuses only the exclusion marker
+ok - a destination guard with no excluded copy present still lets the launch proceed
+ok - a guarded home keeps its own copy at an already excluded path and the launch proceeds
+ok - an ordinary local inheritance failure without an exclusion still only warns
 ok - remote route without an exclusion file is unchanged
 ok - remote exclusion is honored and an existing copy is moved aside
 ok - remote home owns an excluded path after the first convergence
@@ -12,3 +18,4 @@ ok - remote home may replace an excluded path with a symlink
 ok - remote re-inclusion resumes inheritance and keeps the home's own copy
 ok - remote route refuses a malformed exclusion file before sending anything
 ok - a receiver too old to apply an exclusion refuses rather than keeping the copy silently
+exit=0

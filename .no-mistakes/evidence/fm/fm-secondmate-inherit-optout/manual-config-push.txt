@@ -1,0 +1,101 @@
+### S1: primary excludes config/crew-dispatch.json for lab; fm-config-push
+config-push: $LAB/primary -> live secondmate homes
+secondmate lab (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab):
+fm-config-inherit: error: primary source header missing required main-authoritative warning: missing "main-authoritative" data/captain-shared.md at $LAB/primary/data/captain-shared.md
+  crew-dispatch.json: excluded - excluded for this secondmate; moved the existing copy aside to /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab/config/.crew-dispatch.json.excluded.20261209T075643Z
+  dispatch-never-send: unchanged
+  crew-harness: unchanged
+  backlog-backend: unchanged
+  backend: unchanged
+  herdr-presentation-spaces: unchanged
+  herdr-project-groups: unchanged
+  startup-memory-budget: unchanged
+  trace-context: unchanged - session-scoped
+  launch-env-allowlist: unchanged
+  claude-permission-mode: unchanged
+  codex-approval-mode: unchanged
+  lavish-axi-host: unchanged
+  t3code-instances: unchanged
+  keep-ai-trailers: unchanged
+  supervision-host-off: unchanged
+  firstmate-role: unchanged
+  data/captain-shared.md: error - primary source header missing required main-authoritative warning: missing "main-authoritative"
+rc=1
+-- lab/config:
+.crew-dispatch.json.excluded.20261209T075643Z
+.fm-inherit-crew-dispatch.json.excluded
+-- lab/data/captain-shared.md:
+cat: $LAB/lab/data/captain-shared.md: No such file or directory
+### S2: lab writes its own crew-dispatch.json after the marker; push again
+config-push: $LAB/primary -> live secondmate homes
+secondmate lab (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab):
+fm-config-inherit: error: primary source header missing required main-authoritative warning: missing "main-authoritative" data/captain-shared.md at $LAB/primary/data/captain-shared.md
+  crew-dispatch.json: excluded - excluded for this secondmate
+  dispatch-never-send: unchanged
+  crew-harness: unchanged
+  backlog-backend: unchanged
+  backend: unchanged
+  herdr-presentation-spaces: unchanged
+  herdr-project-groups: unchanged
+  startup-memory-budget: unchanged
+  trace-context: unchanged - session-scoped
+  launch-env-allowlist: unchanged
+  claude-permission-mode: unchanged
+  codex-approval-mode: unchanged
+  lavish-axi-host: unchanged
+  t3code-instances: unchanged
+  keep-ai-trailers: unchanged
+  supervision-host-off: unchanged
+  firstmate-role: unchanged
+  data/captain-shared.md: error - primary source header missing required main-authoritative warning: missing "main-authoritative"
+rc=1
+-- lab crew-dispatch.json:
+lab own rules
+.crew-dispatch.json.excluded.20261209T075643Z
+.fm-inherit-crew-dispatch.json.excluded
+crew-dispatch.json
+### S3a: unknown item in exclusion file refuses, nothing changes
+config-push: $LAB/primary -> live secondmate homes
+secondmate lab (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab):
+error: $LAB/primary/config/secondmate-accounts/lab/inherit-exclude: line 1 names config/not-an-item, which is not an inherited item
+  secondmate-accounts/lab/inherit-exclude: error - $LAB/primary/config/secondmate-accounts/lab/inherit-exclude: line 1 names config/not-an-item, which is not an inherited item
+rc=1
+-- lab captain-shared.md (should still be v1):
+cat: $LAB/lab/data/captain-shared.md: No such file or directory
+lab own rules
+### S3b: malformed line refuses
+config-push: $LAB/primary -> live secondmate homes
+secondmate lab (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab):
+error: $LAB/primary/config/secondmate-accounts/lab/inherit-exclude: line 1 is malformed: an item is one path with no spaces or control characters
+  secondmate-accounts/lab/inherit-exclude: error - $LAB/primary/config/secondmate-accounts/lab/inherit-exclude: line 1 is malformed: an item is one path with no spaces or control characters
+rc=1
+### S4: remove the exclusion file; primary inheritance resumes
+config-push: $LAB/primary -> live secondmate homes
+secondmate lab (/private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab):
+fm-config-inherit: error: primary source header missing required main-authoritative warning: missing "main-authoritative" data/captain-shared.md at $LAB/primary/data/captain-shared.md
+  crew-dispatch.json: pushed - moved the secondmate's own copy aside to /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-lab.eEnseT/lab/config/.crew-dispatch.json.excluded.20261209T075651Z
+  dispatch-never-send: unchanged
+  crew-harness: unchanged
+  backlog-backend: unchanged
+  backend: unchanged
+  herdr-presentation-spaces: unchanged
+  herdr-project-groups: unchanged
+  startup-memory-budget: unchanged
+  trace-context: unchanged - session-scoped
+  launch-env-allowlist: unchanged
+  claude-permission-mode: unchanged
+  codex-approval-mode: unchanged
+  lavish-axi-host: unchanged
+  t3code-instances: unchanged
+  keep-ai-trailers: unchanged
+  supervision-host-off: unchanged
+  firstmate-role: unchanged
+  data/captain-shared.md: error - primary source header missing required main-authoritative warning: missing "main-authoritative"
+CONFIG_REREAD: secondmate lab: send failed: error: refusing fleet lifecycle from inside a no-mistakes gate worktree (~/.no-mistakes/repos/d896a8adaca5.git)
+rc=1
+-- lab crew-dispatch.json:
+{"rules":["primary"]}
+.crew-dispatch.json.excluded.20261209T075643Z
+.crew-dispatch.json.excluded.20261209T075651Z
+crew-dispatch.json
+cat: $LAB/lab/data/captain-shared.md: No such file or directory

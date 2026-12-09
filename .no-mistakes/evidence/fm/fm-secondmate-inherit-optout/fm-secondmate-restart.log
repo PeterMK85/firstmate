@@ -1,0 +1,217 @@
+ok - T1 persist is a gate, and asks for open records and task status only
+ok - T2 the mate persists before anything is stopped
+ok - T2b an arrived persist answer is resolved before timeout
+ok - T2c a reply between the preliminary scan and timeout decision wins
+ok - T3 a runtime that cannot prove a restart falls back to the re-read message
+ok - T4 every named mate is accounted for, including one this home does not know
+ok - T5 a refused restart leaves the mate running and reports an unknown outcome
+ok - T8 a local restart re-resolves this home's pin and reports the runtime that came up
+ok - native Ultra survives local restart and the remote restart transport
+ok - T6 a remote mate restarts through the host-local control plane over the fm-on hop
+ok - T6a a remote mate with a per-mate override restarts onto that override, not the default pin
+ok - T6b a remote mate with no override line still restarts onto the default pin
+ok - T6d a legacy pin file still restarts the mate onto its first line
+ok - T6c an unreadable per-mate pin falls back to the re-read path with its agent left running
+ok - T7 an unreachable host is reported honestly instead of claimed as reloaded
+ok - T9 the persist gate retains its explicitly allocated correlation
+ok - T10 pending persist answers are polled as one fleet
+ok - T11 post-stop restart failure is never misreported as a nudge
+ok - T12 relaunch waits do not block fleet persistence polling
+ok - T13 a dead restart worker cannot hang the parent
+ok - T14 a result published during reaping is honored
+ok - T15 an already-current live mate is named by the update pass and genuinely restarted
+ok - T16 an already-current mate with an unprovable runtime keeps the honest nudge path
+ok - T17 a T3 mate is routed to the re-read message by both passes, never restarted
+# all fm-secondmate-restart tests passed
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/post-stop-6259: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/already-current-20351: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/answer-at-timeout-decision-22868: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/pin-13174: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state/sm2.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/relaunch-polling-3729: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state/sm2.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/concurrent-waits-30778: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/native-local-24815: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/order-17938: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/arrived-at-bound-14506: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-rebase: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-auto-gc: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-merge-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/post-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/sendemail-validate: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/applypatch-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/post-checkout: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/post-applypatch: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/post-rewrite: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/commit-msg: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-push: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/post-merge: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks/pre-commit: Permission denied
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state/sm1.git-hooks: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home/state: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819/home: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI/unknown-4819: Directory not empty
+rm: /private/var/folders/5v/__z248gx2vn2zg_zyqs_lfmw0000gn/T/fm-secondmate-restart.98x6CI: Directory not empty
+exit=0
