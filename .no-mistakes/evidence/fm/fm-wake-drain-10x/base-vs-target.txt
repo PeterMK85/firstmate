@@ -1,0 +1,10 @@
+cold: base and target transcripts byte-identical (229 lines)
+cursors: only difference:
+41c41
+< WORK/base/bin/fm-classify-lib.sh: line 1544: warning: command substitution: ignored null byte in input
+---
+> CO/bin/fm-classify-lib.sh: line 1587: warning: command substitution: ignored null byte in input
+lines: base and target transcripts byte-identical (144 lines)
+diverge: base and target transcripts byte-identical (145 lines)
+queue: base and target transcripts byte-identical (144 lines)
+manifest: base and target transcripts byte-identical (72 lines)

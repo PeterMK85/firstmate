@@ -1,0 +1,72 @@
+--- drain rc=0
+[stdout]
+EPOCH	1	signal	sample-task-003.status	signal: sample-task-003.status
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+BRANCH OUTCOMES, ROUTINE (handled by the supervision session since your last drain; for your awareness, nothing to acknowledge):
+[seq 49] sample-task-004: report for sample-task-004 relayed
+[seq 50] sample-task-012: report for sample-task-012 relayed
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation GEN
+[queue]
+1	signal	sample-task-003.status	signal: sample-task-003.status
+[offsets]
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	3900	0
+sample-task-005	4017	0
+sample-task-006	3898	0
+sample-task-007	3898	0
+sample-task-008	3900	0
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0
+sample-task-099	12x	0
+--- drain rc=0
+[stdout]
+[stderr]
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	3900	0
+sample-task-005	4017	0
+sample-task-006	3898	0
+sample-task-007	3898	0
+sample-task-008	3900	0
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0
+sample-task-099	12x	0
+--- drain rc=0
+[stdout]
+EPOCH	2	signal	sample-task-005.status	signal: sample-task-005.status
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation GEN
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	3900	0
+sample-task-005	4017	0
+sample-task-006	3898	0
+sample-task-007	3898	0
+sample-task-008	3900	0
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0
+sample-task-099	12x	0

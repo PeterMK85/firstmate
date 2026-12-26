@@ -1,0 +1,2 @@
+drains=19; distinct notes presented:       60 of 60; rows left in queue:        0
+notes shown in more than one UNREAD STATUS row:        0; unread rows: 60

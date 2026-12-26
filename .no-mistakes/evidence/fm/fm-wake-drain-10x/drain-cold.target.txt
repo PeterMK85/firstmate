@@ -1,0 +1,229 @@
+--- drain rc=0
+[stdout]
+EPOCH	1	signal	sample-task-003.status	signal: sample-task-003.status
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300060]: routine progress line 1 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300120]: routine progress line 2 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300180]: routine progress line 3 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300240]: routine progress line 4 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300300]: routine progress line 5 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300360]: routine progress line 6 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: needs-decision [at=1700300420] [key=step-7]: choose option A or B for stage 7
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300480]: routine progress line 8 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: resolved [at=1700300540] [key=step-7]: answered: option A
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300600]: routine progress line 10 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300660]: routine progress line 11 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300720]: routine progress line 12 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: paused [at=1700300780]: waiting for the nightly build 13
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300840]: routine progress line 14 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300900]: routine progress line 15 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700300960]: routine progress line 16 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301020]: routine progress line 17 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301080]: routine progress line 18 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301140]: routine progress line 19 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301200]: routine progress line 20 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301260]: routine progress line 21 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301320]: routine progress line 22 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301380]: routine progress line 23 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301440]: routine progress line 24 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301500]: routine progress line 25 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301560]: routine progress line 26 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: needs-decision [at=1700301620] [key=step-27]: choose option A or B for stage 27
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301680]: routine progress line 28 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: resolved [at=1700301740] [key=step-27]: answered: option A
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301800]: routine progress line 30 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301860]: routine progress line 31 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700301920]: routine progress line 32 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: paused [at=1700301980]: waiting for the nightly build 33
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302040]: routine progress line 34 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302100]: routine progress line 35 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302160]: routine progress line 36 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302220]: routine progress line 37 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302280]: routine progress line 38 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302340]: routine progress line 39 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: working [at=1700302400]: routine progress line 40 for sample-task-003 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: needs-decision [key=order-sample-task-003]: pick the rollout order for sample-task-003
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-003.status: blocked [key=access-sample-task-003]: needs a sample credential for sample-task-003
+wake annotation: latest wake-EVENT observed at drain, not current state: sample-task-003.status: working: last routine line for sample-task-003
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+sample-task-008 done: sample report for sample-task-008 is ready
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+BRANCH OUTCOMES, ROUTINE (handled by the supervision session since your last drain; for your awareness, nothing to acknowledge):
+[seq 49] sample-task-004: report for sample-task-004 relayed
+[seq 50] sample-task-012: report for sample-task-012 relayed
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation GEN
+[queue]
+1	signal	sample-task-003.status	signal: sample-task-003.status
+[offsets]
+sample-task-001	0	0
+sample-task-002	0	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	0	0
+sample-task-006	0	0
+sample-task-007	0	0
+sample-task-008	0	3900
+sample-task-009	0	0
+sample-task-010	0	0
+sample-task-011	0	0
+sample-task-012	0	0
+--- drain rc=0
+[stdout]
+[stderr]
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+sample-task-001	0	0
+sample-task-002	0	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	0	0
+sample-task-006	0	0
+sample-task-007	0	0
+sample-task-008	0	3900
+sample-task-009	0	0
+sample-task-010	0	0
+sample-task-011	0	0
+sample-task-012	0	0
+--- drain rc=0
+[stdout]
+EPOCH	2	signal	sample-task-005.status	signal: sample-task-005.status
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500060]: routine progress line 1 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500120]: routine progress line 2 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500180]: routine progress line 3 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500240]: routine progress line 4 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500300]: routine progress line 5 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500360]: routine progress line 6 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: needs-decision [at=1700500420] [key=step-7]: choose option A or B for stage 7
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500480]: routine progress line 8 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: resolved [at=1700500540] [key=step-7]: answered: option A
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500600]: routine progress line 10 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500660]: routine progress line 11 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500720]: routine progress line 12 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: paused [at=1700500780]: waiting for the nightly build 13
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500840]: routine progress line 14 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500900]: routine progress line 15 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700500960]: routine progress line 16 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501020]: routine progress line 17 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501080]: routine progress line 18 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501140]: routine progress line 19 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501200]: routine progress line 20 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501260]: routine progress line 21 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501320]: routine progress line 22 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501380]: routine progress line 23 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501440]: routine progress line 24 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501500]: routine progress line 25 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501560]: routine progress line 26 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: needs-decision [at=1700501620] [key=step-27]: choose option A or B for stage 27
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501680]: routine progress line 28 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: resolved [at=1700501740] [key=step-27]: answered: option A
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501800]: routine progress line 30 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501860]: routine progress line 31 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700501920]: routine progress line 32 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: paused [at=1700501980]: waiting for the nightly build 33
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502040]: routine progress line 34 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502100]: routine progress line 35 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502160]: routine progress line 36 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502220]: routine progress line 37 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502280]: routine progress line 38 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502340]: routine progress line 39 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working [at=1700502400]: routine progress line 40 for sample-task-005 with ordinary worker prose
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: needs-decision [key=order-sample-task-005]: pick the rollout order for sample-task-005
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: blocked [key=access-sample-task-005]: needs a sample credential for sample-task-005
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: needs-decision [key=call-sample-task-005]: keep or drop the sample export
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: resolved [key=call-sample-task-005]: keep it
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: last routine line for sample-task-005
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 1
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 2
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 3
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 4
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 5
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 6
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 7
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 8
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 9
+wake annotation: latest wake-EVENT observed at drain, not current state: sample-task-005.status: working: unpresented routine line 10
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation GEN
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+sample-task-001	0	0
+sample-task-002	0	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	4378	0
+sample-task-006	0	0
+sample-task-007	0	0
+sample-task-008	0	3900
+sample-task-009	0	0
+sample-task-010	0	0
+sample-task-011	0	0
+sample-task-012	0	0

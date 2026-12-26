@@ -1,0 +1,5 @@
+$ tests/wake-drain-bench.sh --runs 5 <base ed7ea46a> <target 7680f5ca>
+BASE(ed7ea46a): drain median 20747 ms, acknowledgement median 326 ms (5 runs, 64 status logs, 120 open decisions)
+TARGET(7680f5ca): drain median 1338 ms, acknowledgement median 223 ms (5 runs, 64 status logs, 120 open decisions)
+env -u NO_MISTAKES_GATE bash tests/wake-drain-bench.sh --runs 5 $W/base .  39.71s user 84.62s system 81% cpu 2:33.03 total
+exit=0

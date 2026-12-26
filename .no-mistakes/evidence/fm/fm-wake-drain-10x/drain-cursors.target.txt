@@ -1,0 +1,134 @@
+--- drain rc=0
+[stdout]
+EPOCH	1	signal	sample-task-003.status	signal: sample-task-003.status
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+sample-task-008 done: sample report for sample-task-008 is ready
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=repl] needs-decision: replaced log
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=short] blocked: truncated
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+BRANCH OUTCOMES, ROUTINE (handled by the supervision session since your last drain; for your awareness, nothing to acknowledge):
+[seq 49] sample-task-004: report for sample-task-004 relayed
+[seq 50] sample-task-012: report for sample-task-012 relayed
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 1 --recovery-generation GEN
+CO/bin/fm-classify-lib.sh: line 1587: warning: command substitution: ignored null byte in input
+[queue]
+1	signal	sample-task-003.status	signal: sample-task-003.status
+[offsets]
+empty	0	0
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	4017	0
+sample-task-006	0	0
+sample-task-008	3900	3900
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0
+--- drain rc=0
+[stdout]
+[stderr]
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+empty	0	0
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	4017	0
+sample-task-006	0	0
+sample-task-008	3900	3900
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0
+--- drain rc=0
+[stdout]
+EPOCH	2	signal	sample-task-005.status	signal: sample-task-005.status
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 1
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 2
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 3
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 4
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 5
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 6
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 7
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 8
+wake annotation: unread wake-EVENT since last drain, not current state: sample-task-005.status: working: unpresented routine line 9
+wake annotation: latest wake-EVENT observed at drain, not current state: sample-task-005.status: working: unpresented routine line 10
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=repl] needs-decision: replaced log
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=short] blocked: truncated
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 42, recorded 1137d ago] sample-task-007: sample outcome 42 for sample-task-007
+[seq 48, recorded 1137d ago] sample-task-001: sample outcome 48 for sample-task-001
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 48; until then every drain presents them again
+[stderr]
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation GEN
+[queue]
+2	signal	sample-task-005.status	signal: sample-task-005.status
+[offsets]
+empty	0	0
+sample-task-001	4045	0
+sample-task-002	3898	0
+sample-task-003	3898	0
+sample-task-004	0	0
+sample-task-005	4378	0
+sample-task-006	0	0
+sample-task-008	3900	3900
+sample-task-009	4045	0
+sample-task-010	3898	0
+sample-task-011	3898	0
+sample-task-012	3900	0

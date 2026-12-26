@@ -1,0 +1,4 @@
+$ PATH with stock macOS bash 3.2 first: tests/wake-drain-bench.sh --runs 2 --tasks 16 --lines 60 BASE TARGET
+BASE(ed7ea46a): drain median 5869 ms, acknowledgement median 484 ms (2 runs, 16 status logs, 30 open decisions)
+TARGET: drain median 1764 ms, acknowledgement median 319 ms (2 runs, 16 status logs, 30 open decisions)
+exit=0
