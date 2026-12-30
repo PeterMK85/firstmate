@@ -1,0 +1,526 @@
+== round 1 drain
+rc=0
+EPOCH	1	signal	sample-task-002.status	signal: x
+EPOCH	2	signal	sample-task-004.status	signal: y
+STATUS OUTCOME BACKSTOP (newest captain-facing task event has no covering branch outcome):
+sample-task-008 done: sample report for sample-task-008 is ready
+sample-task-016 done: sample report for sample-task-016 is ready
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+sample-task-013 [key=order-sample-task-013] needs-decision: pick the rollout order for sample-task-013
+sample-task-013 [key=access-sample-task-013] blocked: needs a sample credential for sample-task-013
+sample-task-014 [key=order-sample-task-014] needs-decision: pick the rollout order for sample-task-014
+sample-task-014 [key=access-sample-task-014] blocked: needs a sample credential for sample-task-014
+sample-task-015 [key=order-sample-task-015] needs-decision: pick the rollout order for sample-task-015
+sample-task-015 [key=access-sample-task-015] blocked: needs a sample credential for sample-task-015
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 54, recorded 1141d ago] sample-task-007: sample outcome 54 for sample-task-007
+[seq 60, recorded 1141d ago] sample-task-013: sample outcome 60 for sample-task-013
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 60; until then every drain presents them again
+BRANCH OUTCOMES, ROUTINE (handled by the supervision session since your last drain; for your awareness, nothing to acknowledge):
+[seq 65] sample-task-004: report for sample-task-004 relayed
+[seq 66] sample-task-012: report for sample-task-012 relayed
+wake drain: retired 2 unusable queue row(s) that carried no sequence to present or acknowledge:
+wake drain:   short row
+wake drain:   1700000000	abc	signal	k	p
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 2 --recovery-generation GEN
+== round 1 ack 4 args
+rc=0
+== round 1 state
+sample-task-001	5890	0
+sample-task-002	5743	0
+sample-task-003	5743	0
+sample-task-004	5745	0
+sample-task-005	5862	0
+sample-task-006	5743	0
+sample-task-007	5743	0
+sample-task-008	5745	5745
+sample-task-009	5890	0
+sample-task-010	5743	0
+sample-task-011	5743	0
+sample-task-012	5745	0
+sample-task-013	5890	0
+sample-task-014	5743	0
+sample-task-015	5743	0
+sample-task-016	5574	5574
+.sample-task-001.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-001	needs-decision	pick the rollout order for sample-task-001
+access-sample-task-001	blocked	needs a sample credential for sample-task-001.sample-task-002.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-002	needs-decision	pick the rollout order for sample-task-002
+access-sample-task-002	blocked	needs a sample credential for sample-task-002.sample-task-003.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-003	needs-decision	pick the rollout order for sample-task-003
+access-sample-task-003	blocked	needs a sample credential for sample-task-003.sample-task-004.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-004	needs-decision	pick the rollout order for sample-task-004
+access-sample-task-004	blocked	needs a sample credential for sample-task-004.sample-task-005.open-decisions-cursor
+version=9:ship
+offset=6223
+order-sample-task-005	needs-decision	pick the rollout order for sample-task-005
+access-sample-task-005	blocked	needs a sample credential for sample-task-005.sample-task-006.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-006	needs-decision	pick the rollout order for sample-task-006
+access-sample-task-006	blocked	needs a sample credential for sample-task-006.sample-task-007.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-007	needs-decision	pick the rollout order for sample-task-007
+access-sample-task-007	blocked	needs a sample credential for sample-task-007.sample-task-008.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-008	needs-decision	pick the rollout order for sample-task-008
+access-sample-task-008	blocked	needs a sample credential for sample-task-008.sample-task-009.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-009	needs-decision	pick the rollout order for sample-task-009
+access-sample-task-009	blocked	needs a sample credential for sample-task-009.sample-task-010.open-decisions-cursor
+version=9:scout
+offset=6104
+order-sample-task-010	needs-decision	pick the rollout order for sample-task-010
+access-sample-task-010	blocked	needs a sample credential for sample-task-010.sample-task-011.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-011	needs-decision	pick the rollout order for sample-task-011
+access-sample-task-011	blocked	needs a sample credential for sample-task-011.sample-task-012.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-012	needs-decision	pick the rollout order for sample-task-012
+access-sample-task-012	blocked	needs a sample credential for sample-task-012.sample-task-013.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-013	needs-decision	pick the rollout order for sample-task-013
+access-sample-task-013	blocked	needs a sample credential for sample-task-013.sample-task-014.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-014	needs-decision	pick the rollout order for sample-task-014
+access-sample-task-014	blocked	needs a sample credential for sample-task-014.sample-task-015.open-decisions-cursor
+version=9:ship
+offset=6104
+order-sample-task-015	needs-decision	pick the rollout order for sample-task-015
+access-sample-task-015	blocked	needs a sample credential for sample-task-015.sample-task-016.open-decisions-cursor
+version=9:secondmate
+offset=5574
+call-sample-task-005	sample-task-005	call-sample-task-005	Choose the sample order for call-sample-task-005
+== round 2 drain
+rc=0
+EPOCH	9	check	inactive-outcome:deadbeef	payload
+EPOCH	10	signal	sample-task-002.status	signal: x
+EPOCH	11	signal	sample-task-004.status	signal: y
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+sample-task-013 [key=order-sample-task-013] needs-decision: pick the rollout order for sample-task-013
+sample-task-013 [key=access-sample-task-013] blocked: needs a sample credential for sample-task-013
+sample-task-014 [key=order-sample-task-014] needs-decision: pick the rollout order for sample-task-014
+sample-task-014 [key=access-sample-task-014] blocked: needs a sample credential for sample-task-014
+sample-task-015 [key=order-sample-task-015] needs-decision: pick the rollout order for sample-task-015
+sample-task-015 [key=access-sample-task-015] blocked: needs a sample credential for sample-task-015
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 54, recorded 1141d ago] sample-task-007: sample outcome 54 for sample-task-007
+[seq 60, recorded 1141d ago] sample-task-013: sample outcome 60 for sample-task-013
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 60; until then every drain presents them again
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 11 --recovery-generation GEN
+== round 2 ack 4 args
+rc=1
+wake drain: inactive outcome receipt could not be recorded safely
+== round 2 state
+9	check	inactive-outcome:deadbeef	payload
+10	signal	sample-task-002.status	signal: x
+11	signal	sample-task-004.status	signal: y
+sample-task-001	5890	0
+sample-task-002	5743	0
+sample-task-003	5743	0
+sample-task-004	5745	0
+sample-task-005	5862	0
+sample-task-006	5743	0
+sample-task-007	5743	0
+sample-task-008	5745	5745
+sample-task-009	5890	0
+sample-task-010	5743	0
+sample-task-011	5743	0
+sample-task-012	5745	0
+sample-task-013	5890	0
+sample-task-014	5743	0
+sample-task-015	5743	0
+sample-task-016	5574	5574
+.sample-task-001.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-001	needs-decision	pick the rollout order for sample-task-001
+access-sample-task-001	blocked	needs a sample credential for sample-task-001.sample-task-002.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-002	needs-decision	pick the rollout order for sample-task-002
+access-sample-task-002	blocked	needs a sample credential for sample-task-002.sample-task-003.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-003	needs-decision	pick the rollout order for sample-task-003
+access-sample-task-003	blocked	needs a sample credential for sample-task-003.sample-task-004.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-004	needs-decision	pick the rollout order for sample-task-004
+access-sample-task-004	blocked	needs a sample credential for sample-task-004.sample-task-005.open-decisions-cursor
+version=9:ship
+offset=6223
+order-sample-task-005	needs-decision	pick the rollout order for sample-task-005
+access-sample-task-005	blocked	needs a sample credential for sample-task-005.sample-task-006.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-006	needs-decision	pick the rollout order for sample-task-006
+access-sample-task-006	blocked	needs a sample credential for sample-task-006.sample-task-007.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-007	needs-decision	pick the rollout order for sample-task-007
+access-sample-task-007	blocked	needs a sample credential for sample-task-007.sample-task-008.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-008	needs-decision	pick the rollout order for sample-task-008
+access-sample-task-008	blocked	needs a sample credential for sample-task-008.sample-task-009.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-009	needs-decision	pick the rollout order for sample-task-009
+access-sample-task-009	blocked	needs a sample credential for sample-task-009.sample-task-010.open-decisions-cursor
+version=9:scout
+offset=6104
+order-sample-task-010	needs-decision	pick the rollout order for sample-task-010
+access-sample-task-010	blocked	needs a sample credential for sample-task-010.sample-task-011.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-011	needs-decision	pick the rollout order for sample-task-011
+access-sample-task-011	blocked	needs a sample credential for sample-task-011.sample-task-012.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-012	needs-decision	pick the rollout order for sample-task-012
+access-sample-task-012	blocked	needs a sample credential for sample-task-012.sample-task-013.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-013	needs-decision	pick the rollout order for sample-task-013
+access-sample-task-013	blocked	needs a sample credential for sample-task-013.sample-task-014.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-014	needs-decision	pick the rollout order for sample-task-014
+access-sample-task-014	blocked	needs a sample credential for sample-task-014.sample-task-015.open-decisions-cursor
+version=9:ship
+offset=6104
+order-sample-task-015	needs-decision	pick the rollout order for sample-task-015
+access-sample-task-015	blocked	needs a sample credential for sample-task-015.sample-task-016.open-decisions-cursor
+version=9:secondmate
+offset=5574
+call-sample-task-005	sample-task-005	call-sample-task-005	Choose the sample order for call-sample-task-005
+== round 3 drain
+rc=0
+EPOCH	12	signal	sample-task-002.status	signal: x
+EPOCH	13	signal	sample-task-004.status	signal: y
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+sample-task-013 [key=order-sample-task-013] needs-decision: pick the rollout order for sample-task-013
+sample-task-013 [key=access-sample-task-013] blocked: needs a sample credential for sample-task-013
+sample-task-014 [key=order-sample-task-014] needs-decision: pick the rollout order for sample-task-014
+sample-task-014 [key=access-sample-task-014] blocked: needs a sample credential for sample-task-014
+sample-task-015 [key=order-sample-task-015] needs-decision: pick the rollout order for sample-task-015
+sample-task-015 [key=access-sample-task-015] blocked: needs a sample credential for sample-task-015
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 54, recorded 1141d ago] sample-task-007: sample outcome 54 for sample-task-007
+[seq 60, recorded 1141d ago] sample-task-013: sample outcome 60 for sample-task-013
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 60; until then every drain presents them again
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 13 --recovery-generation GEN
+== round 3 ack 4 args
+rc=0
+== round 3 state
+sample-task-001	5890	0
+sample-task-002	5743	0
+sample-task-003	5743	0
+sample-task-004	5745	0
+sample-task-005	5862	0
+sample-task-006	5743	0
+sample-task-007	5743	0
+sample-task-008	5745	5745
+sample-task-009	5890	0
+sample-task-010	5743	0
+sample-task-011	5743	0
+sample-task-012	5745	0
+sample-task-013	5890	0
+sample-task-014	5743	0
+sample-task-015	5743	0
+sample-task-016	5574	5574
+.sample-task-001.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-001	needs-decision	pick the rollout order for sample-task-001
+access-sample-task-001	blocked	needs a sample credential for sample-task-001.sample-task-002.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-002	needs-decision	pick the rollout order for sample-task-002
+access-sample-task-002	blocked	needs a sample credential for sample-task-002.sample-task-003.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-003	needs-decision	pick the rollout order for sample-task-003
+access-sample-task-003	blocked	needs a sample credential for sample-task-003.sample-task-004.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-004	needs-decision	pick the rollout order for sample-task-004
+access-sample-task-004	blocked	needs a sample credential for sample-task-004.sample-task-005.open-decisions-cursor
+version=9:ship
+offset=6223
+order-sample-task-005	needs-decision	pick the rollout order for sample-task-005
+access-sample-task-005	blocked	needs a sample credential for sample-task-005.sample-task-006.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-006	needs-decision	pick the rollout order for sample-task-006
+access-sample-task-006	blocked	needs a sample credential for sample-task-006.sample-task-007.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-007	needs-decision	pick the rollout order for sample-task-007
+access-sample-task-007	blocked	needs a sample credential for sample-task-007.sample-task-008.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-008	needs-decision	pick the rollout order for sample-task-008
+access-sample-task-008	blocked	needs a sample credential for sample-task-008.sample-task-009.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-009	needs-decision	pick the rollout order for sample-task-009
+access-sample-task-009	blocked	needs a sample credential for sample-task-009.sample-task-010.open-decisions-cursor
+version=9:scout
+offset=6104
+order-sample-task-010	needs-decision	pick the rollout order for sample-task-010
+access-sample-task-010	blocked	needs a sample credential for sample-task-010.sample-task-011.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-011	needs-decision	pick the rollout order for sample-task-011
+access-sample-task-011	blocked	needs a sample credential for sample-task-011.sample-task-012.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-012	needs-decision	pick the rollout order for sample-task-012
+access-sample-task-012	blocked	needs a sample credential for sample-task-012.sample-task-013.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-013	needs-decision	pick the rollout order for sample-task-013
+access-sample-task-013	blocked	needs a sample credential for sample-task-013.sample-task-014.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-014	needs-decision	pick the rollout order for sample-task-014
+access-sample-task-014	blocked	needs a sample credential for sample-task-014.sample-task-015.open-decisions-cursor
+version=9:ship
+offset=6104
+order-sample-task-015	needs-decision	pick the rollout order for sample-task-015
+access-sample-task-015	blocked	needs a sample credential for sample-task-015.sample-task-016.open-decisions-cursor
+version=9:secondmate
+offset=5574
+call-sample-task-005	sample-task-005	call-sample-task-005	Choose the sample order for call-sample-task-005
+== round 4 drain
+rc=0
+EPOCH	14	signal	sample-task-002.status	signal: x
+EPOCH	15	signal	sample-task-004.status	signal: y
+OPEN DECISIONS (still open, folded from the durable status logs - not just the latest line):
+sample-task-001 [key=order-sample-task-001] needs-decision: pick the rollout order for sample-task-001
+sample-task-001 [key=access-sample-task-001] blocked: needs a sample credential for sample-task-001
+sample-task-002 [key=order-sample-task-002] needs-decision: pick the rollout order for sample-task-002
+sample-task-002 [key=access-sample-task-002] blocked: needs a sample credential for sample-task-002
+sample-task-003 [key=order-sample-task-003] needs-decision: pick the rollout order for sample-task-003
+sample-task-003 [key=access-sample-task-003] blocked: needs a sample credential for sample-task-003
+sample-task-004 [key=order-sample-task-004] needs-decision: pick the rollout order for sample-task-004
+sample-task-004 [key=access-sample-task-004] blocked: needs a sample credential for sample-task-004
+sample-task-005 [key=order-sample-task-005] needs-decision: pick the rollout order for sample-task-005
+sample-task-005 [key=access-sample-task-005] blocked: needs a sample credential for sample-task-005
+sample-task-006 [key=order-sample-task-006] needs-decision: pick the rollout order for sample-task-006
+sample-task-006 [key=access-sample-task-006] blocked: needs a sample credential for sample-task-006
+sample-task-007 [key=order-sample-task-007] needs-decision: pick the rollout order for sample-task-007
+sample-task-007 [key=access-sample-task-007] blocked: needs a sample credential for sample-task-007
+sample-task-008 [key=order-sample-task-008] needs-decision: pick the rollout order for sample-task-008
+sample-task-008 [key=access-sample-task-008] blocked: needs a sample credential for sample-task-008
+sample-task-009 [key=order-sample-task-009] needs-decision: pick the rollout order for sample-task-009
+sample-task-009 [key=access-sample-task-009] blocked: needs a sample credential for sample-task-009
+sample-task-010 [key=order-sample-task-010] needs-decision: pick the rollout order for sample-task-010
+sample-task-010 [key=access-sample-task-010] blocked: needs a sample credential for sample-task-010
+sample-task-011 [key=order-sample-task-011] needs-decision: pick the rollout order for sample-task-011
+sample-task-011 [key=access-sample-task-011] blocked: needs a sample credential for sample-task-011
+sample-task-012 [key=order-sample-task-012] needs-decision: pick the rollout order for sample-task-012
+sample-task-012 [key=access-sample-task-012] blocked: needs a sample credential for sample-task-012
+sample-task-013 [key=order-sample-task-013] needs-decision: pick the rollout order for sample-task-013
+sample-task-013 [key=access-sample-task-013] blocked: needs a sample credential for sample-task-013
+sample-task-014 [key=order-sample-task-014] needs-decision: pick the rollout order for sample-task-014
+sample-task-014 [key=access-sample-task-014] blocked: needs a sample credential for sample-task-014
+sample-task-015 [key=order-sample-task-015] needs-decision: pick the rollout order for sample-task-015
+sample-task-015 [key=access-sample-task-015] blocked: needs a sample credential for sample-task-015
+OPEN DECISIONS: close one by answering it: bin/fm-send.sh <task> --resolve-key <key> '<answer>'
+OPEN DECISIONS: <key> is the [key=...] printed before the verb; a token inside a note is prose, not a key.
+RECORD DIVERGENCE (answered in the status log, still held in the backlog - nothing was closed automatically):
+call-sample-task-005 [key=call-sample-task-005] reads resolved in sample-task-005's status log but is still held for the captain: Choose the sample order for call-sample-task-005
+RECORD DIVERGENCE: reconcile each one - record the captain's own words with bin/fm-captain-hold.sh answer <task> --decision-file <path>, or re-open the status decision when that resolution was not the captain's word.
+BRANCH OUTCOMES (captain outcomes the supervision session recorded for you, one line per task, oldest first; each says what was true when it was recorded, so check the task's current state first, including its still-open decisions listed above under OPEN DECISIONS, and sort them into still open and already settled, such as a decision since answered, a PR since merged, or a task since finished - process the still-open ones as firstmate: tell the captain, land or merge what is ready, answer or escalate a decision, or act on a blocker; your reply to the captain covers only those, as if the settled ones had never been listed, and a settled one needs only the acknowledgement):
+[seq 54, recorded 1141d ago] sample-task-007: sample outcome 54 for sample-task-007
+[seq 60, recorded 1141d ago] sample-task-013: sample outcome 60 for sample-task-013
+BRANCH OUTCOMES: after processing them run bin/fm-branch-outcome.sh mark-processed --through 60; until then every drain presents them again
+WAKE_ACK_REQUIRED: after handling completes run bin/fm-wake-drain.sh --ack-through 15 --recovery-generation GEN
+== round 4 ack 4 args
+rc=0
+== round 4 state
+sample-task-001	5890	0
+sample-task-002	5743	0
+sample-task-003	5743	0
+sample-task-004	5745	0
+sample-task-005	5862	0
+sample-task-006	5743	0
+sample-task-007	5743	0
+sample-task-008	5745	5745
+sample-task-009	5890	0
+sample-task-010	5743	0
+sample-task-011	5743	0
+sample-task-012	5745	0
+sample-task-013	5890	0
+sample-task-014	5743	0
+sample-task-015	5743	0
+sample-task-016	5574	5574
+.sample-task-001.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-001	needs-decision	pick the rollout order for sample-task-001
+access-sample-task-001	blocked	needs a sample credential for sample-task-001.sample-task-002.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-002	needs-decision	pick the rollout order for sample-task-002
+access-sample-task-002	blocked	needs a sample credential for sample-task-002.sample-task-003.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-003	needs-decision	pick the rollout order for sample-task-003
+access-sample-task-003	blocked	needs a sample credential for sample-task-003.sample-task-004.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-004	needs-decision	pick the rollout order for sample-task-004
+access-sample-task-004	blocked	needs a sample credential for sample-task-004.sample-task-005.open-decisions-cursor
+version=9:ship
+offset=6223
+order-sample-task-005	needs-decision	pick the rollout order for sample-task-005
+access-sample-task-005	blocked	needs a sample credential for sample-task-005.sample-task-006.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-006	needs-decision	pick the rollout order for sample-task-006
+access-sample-task-006	blocked	needs a sample credential for sample-task-006.sample-task-007.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-007	needs-decision	pick the rollout order for sample-task-007
+access-sample-task-007	blocked	needs a sample credential for sample-task-007.sample-task-008.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-008	needs-decision	pick the rollout order for sample-task-008
+access-sample-task-008	blocked	needs a sample credential for sample-task-008.sample-task-009.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-009	needs-decision	pick the rollout order for sample-task-009
+access-sample-task-009	blocked	needs a sample credential for sample-task-009.sample-task-010.open-decisions-cursor
+version=9:scout
+offset=6104
+order-sample-task-010	needs-decision	pick the rollout order for sample-task-010
+access-sample-task-010	blocked	needs a sample credential for sample-task-010.sample-task-011.open-decisions-cursor
+version=9:ship
+offset=5743
+order-sample-task-011	needs-decision	pick the rollout order for sample-task-011
+access-sample-task-011	blocked	needs a sample credential for sample-task-011.sample-task-012.open-decisions-cursor
+version=9:secondmate
+offset=5745
+order-sample-task-012	needs-decision	pick the rollout order for sample-task-012
+access-sample-task-012	blocked	needs a sample credential for sample-task-012.sample-task-013.open-decisions-cursor
+version=9:ship
+offset=5890
+order-sample-task-013	needs-decision	pick the rollout order for sample-task-013
+access-sample-task-013	blocked	needs a sample credential for sample-task-013.sample-task-014.open-decisions-cursor
+version=9:scout
+offset=5743
+order-sample-task-014	needs-decision	pick the rollout order for sample-task-014
+access-sample-task-014	blocked	needs a sample credential for sample-task-014.sample-task-015.open-decisions-cursor
+version=9:ship
+offset=6104
+order-sample-task-015	needs-decision	pick the rollout order for sample-task-015
+access-sample-task-015	blocked	needs a sample credential for sample-task-015.sample-task-016.open-decisions-cursor
+version=9:secondmate
+offset=5574
+call-sample-task-005	sample-task-005	call-sample-task-005	Choose the sample order for call-sample-task-005

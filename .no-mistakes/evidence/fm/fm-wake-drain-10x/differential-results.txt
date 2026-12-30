@@ -1,0 +1,16 @@
+### lifecycle
+lifecycle: IDENTICAL (     534 lines)
+### hostile
+hostile: DIFFERS
+60c60
+< CHECKOUT/bin/fm-classify-lib.sh: line 1739: warning: command substitution: ignored null byte in input
+---
+> CHECKOUT/bin/fm-classify-lib.sh: line 2638: warning: command substitution: ignored null byte in input
+331c331
+< CHECKOUT/bin/fm-classify-lib.sh: line 1544: warning: command substitution: ignored null byte in input
+---
+> CHECKOUT/bin/fm-classify-lib.sh: line 1587: warning: command substitution: ignored null byte in input
+### divergence
+divergence: IDENTICAL (     531 lines)
+### queue
+queue: IDENTICAL (     526 lines)

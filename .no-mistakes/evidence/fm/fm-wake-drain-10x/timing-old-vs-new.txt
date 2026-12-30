@@ -1,0 +1,6 @@
+Same generated home (64 logs, 120 open decisions). Base e6b9aaab = .t-base, change = worktree root.
+# wake-drain-bench.sh --runs 1 .t-base .   (exit 0: also asserts identical output, queue and offsets)
+BASE: drain median 33833 ms, acknowledgement median 498 ms (1 runs, 64 status logs, 120 open decisions)
+CHANGE: drain median 1874 ms, acknowledgement median 343 ms (1 runs, 64 status logs, 120 open decisions)
+# wake-drain-bench.sh --runs 7 .  (ran alongside the comparison)
+CHANGE: drain median 2634 ms, acknowledgement median 457 ms (7 runs, 64 status logs, 120 open decisions)

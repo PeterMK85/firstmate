@@ -1,0 +1,5 @@
+ok - batched, file-by-file, and cursor-free reads print and commit the same drain
+ok - a decision cursor is used only for the exact log, endpoint, kind, and fold version it was folded from
+ok - acknowledging a drain consumes exactly its rows and leaves a later wake queued
+ok - a task id with a leading dash is presented like any other
+ok - a malformed or duplicated manifest row presents nothing and commits nothing
